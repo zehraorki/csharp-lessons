@@ -1,4 +1,4 @@
-# C# Lessons & Practice
+# C# Lessons
 
 This repository contains code examples, exercises, and practice files created while learning and reinforcing the fundamentals of the C# programming language.
 
